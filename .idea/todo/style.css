@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+li {
+    cursor: pointer;
+    list-style-type: none;
+}
+
+li button {
+    margin-left: 10px;
+}

@@ -1,0 +1,63 @@
+
+.simple-app {
+    max-width: 600px;
+    margin: 50px auto;
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+.simple-form {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.simple-form input,
+.simple-form select,
+.simple-form textarea,
+.simple-form button {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.simple-form button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.movie-list {
+    margin-top: 20px;
+}
+
+.movie-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+}
+
+.movie-item strong {
+    font-size: 1.1em;
+}
+
+.movie-item p {
+    margin: 4px 0 0 0;
+}
+
+.movie-item .rating {
+    font-size: 1.2em;
+}
+
+.movie-item button {
+    padding: 5px 10px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
